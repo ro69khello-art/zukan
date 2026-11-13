@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>人生図鑑（仮）— あなたの人生を、一冊の図鑑に。</title>
-<meta name="description" content="行った県、入った温泉、歩いた城、食べたご当地麺。人生の経験をぜんぶ一冊の図鑑にするiPhoneアプリを個人開発中。事前登録受付中です。">
-<meta property="og:title" content="人生図鑑（仮）— あなたの人生を、一冊の図鑑に。">
-<meta property="og:description" content="人生の経験をぜんぶ一冊の図鑑にするiPhoneアプリ。事前登録受付中。">
+<title>人生図鑑 — あなたの人生を、一冊の図鑑に。</title>
+<meta name="description" content="行った県、入った温泉、歩いた城、食べたご当地麺。都道府県・温泉・城・ご当地麺の全309項目を、一冊の図鑑として集めるiPhoneアプリ。App Storeで無料配信中。">
+<meta property="og:title" content="人生図鑑 — あなたの人生を、一冊の図鑑に。">
+<meta property="og:description" content="都道府県・温泉・城・ご当地麺の全309項目を、一冊の図鑑として集めるiPhoneアプリ。App Storeで無料配信中。">
 <meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23C73E2C'/%3E%3Ctext x='50' y='68' font-size='52' font-weight='bold' text-anchor='middle' fill='%23FFF' font-family='serif'%3E図%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -104,13 +104,12 @@
 
   /* ───── phone mock ───── */
   .stage { padding: 64px 0 8px; }
-  .phone {
+  .shot {
     width: min(320px, 78vw); margin: 0 auto;
-    border-radius: 44px; padding: 12px;
-    background: var(--ink-deep);
-    box-shadow: 0 30px 60px rgba(23, 30, 43, .28), 0 4px 12px rgba(23, 30, 43, .18);
+    border-radius: 24px; border: 1px solid var(--rule);
+    box-shadow: 0 20px 44px rgba(23, 30, 43, .16);
+    height: auto;
   }
-  .phone img { border-radius: 34px; }
   .stage-cap {
     text-align: center; margin-top: 22px; font-size: 12.5px; color: var(--muted); letter-spacing: .14em;
   }
@@ -179,17 +178,10 @@
   }
   .f-brand { display: flex; align-items: center; gap: 9px; font-family: var(--serif); font-weight: 600; font-size: 14px; color: var(--ink); }
   .f-brand .brand-mark { width: 26px; height: 26px; font-size: 14px; border-radius: 7px; }
-  .f-x { text-decoration: none; border-bottom: 1px solid var(--rule); display: inline-block; padding: 12px 2px; }
+  .f-x { text-decoration: none; border-bottom: 1px solid currentColor; display: inline-block; padding: 12px 2px; }
   .f-x:hover { color: var(--ink); }
 
-  /* secondary cta + maker */
-  .cta-sub {
-    display: inline-block; margin-top: 26px; padding: 12px 6px;
-    font-weight: 700; font-size: 14.5px; letter-spacing: .04em;
-    color: var(--vermillion-deep); text-decoration: none;
-    border-bottom: 1px solid var(--vermillion-deep);
-  }
-  .cta-sub:hover { color: var(--vermillion); border-color: var(--vermillion); }
+  /* maker */
   .maker {
     margin-top: 56px; display: flex; align-items: center; gap: 18px;
     background: var(--paper-raise); border: 1px solid var(--rule); border-radius: 16px; padding: 20px 22px;
@@ -208,11 +200,11 @@
 
 <header>
   <div class="h-inner">
-    <a class="brand" href="#" aria-label="人生図鑑（仮）">
+    <a class="brand" href="./" aria-label="人生図鑑">
       <span class="brand-mark" aria-hidden="true">図</span>
-      <span class="brand-name">人生図鑑<span style="font-size:.72em; color:var(--muted);">（仮）</span></span>
+      <span class="brand-name">人生図鑑</span>
     </a>
-    <span class="h-tag">個人開発・制作中</span>
+    <span class="h-tag">App Storeで配信中</span>
   </div>
 </header>
 
@@ -222,19 +214,18 @@
     <div class="hero">
       <p class="kicker">Life Collection Field Guide</p>
       <h1>あなたの人生を、<br><span class="accent">一冊の図鑑</span>に。</h1>
-      <p class="hero-list">行った県。入った温泉。歩いた城。<br>食べたご当地麺。はじめての一人旅。</p>
-      <p class="hero-lead">散らばっていた「人生でやったこと」が、<br>達成率と実績をそなえた一冊の図鑑になります。<br>iPhoneアプリとして、個人開発で制作中です。</p>
+      <p class="hero-list">行った県。入った温泉。<br>歩いた城。食べたご当地麺。</p>
+      <p class="hero-lead">散らばっていた「人生でやったこと」が、<br>達成率と実績をそなえた一冊の図鑑になります。<br>iPhoneアプリとして、App Storeで無料配信中です。</p>
+      <div class="cta-block" style="margin-top:34px;">
+        <a class="cta" href="https://apps.apple.com/jp/app/id6808617081">App Storeで見る（無料）</a>
+        <p class="cta-note">iPhone専用・iOS 15.0以上</p>
+      </div>
       <div class="hero-rule" role="presentation"></div>
     </div>
 
     <div class="stage">
-      <div class="phone">
-        <img src="png/card-a-lp.png" alt="アプリ画面のイメージ: 都道府県・温泉・城・ご当地麺の図鑑と人生の達成率が1画面にまとまっている" loading="eager">
-      </div>
-      <p class="stage-cap">— 開発中の画面イメージ —</p>
-      <div style="text-align:center;">
-        <a class="cta-sub" href="https://docs.google.com/forms/d/e/1FAIpQLSepaC_uwpKIDaKZJRRTD216CoiCTLeAkJi6QpHua_WTklDgyg/viewform">リリース通知を受け取る（30秒）→</a>
-      </div>
+      <img class="shot" src="png/shelf-1.1.0.png" width="640" height="1385" alt="App Storeのスクリーンショット（ホーム画面）: 都道府県・温泉めぐり・城めぐり・ご当地麺の図鑑と、全309項目に対する人生の達成率が1画面にまとまっている" loading="eager">
+      <p class="stage-cap">— App Storeの画面より —</p>
     </div>
 
     <section>
@@ -249,7 +240,7 @@
         </div>
         <div>
           <h3>図鑑には「全部で何個か」が書いてある</h3>
-          <p>温泉47湯、城47城、ご当地麺47杯 —— 各都道府県から1つずつ。ただのリストではなく、分母のある図鑑だから「あと何個」が見える。埋めたくなる。</p>
+          <p>都道府県47、温泉90湯、城82城、ご当地麺90杯 —— あわせて309項目。温泉・城・ご当地麺は、どの都道府県にも1つ以上あります。分母のある図鑑だから「あと何個」が見える。埋めたくなる。</p>
         </div>
       </div>
 
@@ -259,7 +250,7 @@
         </div>
         <div>
           <h3>記録すると、人生の実績が解除される</h3>
-          <p>「全県制覇」「湯の達人」。記録した瞬間、レア度★つきの実績が静かに解除されます。ゲームの実績システムの、人生版。</p>
+          <p>「全県制覇」「湯の達人」。記録した瞬間、レア度★つきの実績が解除されます。ゲームの実績システムの、人生版。</p>
         </div>
       </div>
 
@@ -269,7 +260,7 @@
         </div>
         <div>
           <h3>記録は、自分だけのもの</h3>
-          <p>完全ローカル保存。アカウント登録なし、広告なし、あなたの記録がどこかのサーバーに送られることはありません。</p>
+          <p>記録はお使いのiPhoneの中に保存。アカウント登録なし、広告なし。本アプリがあなたの記録をサーバーに送ることはありません。</p>
         </div>
       </div>
 
@@ -279,7 +270,7 @@
         </div>
         <div>
           <h3>見せたいときだけ、一枚のカードで</h3>
-          <p>普段は非公開。自慢したい夜だけ、人生のステータスを一枚の画像にして共有できます。</p>
+          <p>普段は非公開。自慢したい夜だけ、人生のステータスを一枚の画像にして共有・保存できます。</p>
         </div>
       </div>
     </section>
@@ -287,15 +278,15 @@
     <section>
       <div class="sec-head">
         <span class="sec-no">Index</span>
-        <h2>収録予定の図鑑（一部）</h2>
+        <h2>収録している図鑑</h2>
       </div>
       <div class="list-card">
         <div class="list-row"><span class="list-name">都道府県</span><span class="list-den">全 47</span></div>
-        <div class="list-row"><span class="list-name">温泉めぐり</span><span class="list-den">全 47</span></div>
-        <div class="list-row"><span class="list-name">城めぐり</span><span class="list-den">全 47</span></div>
-        <div class="list-row"><span class="list-name">ご当地麺</span><span class="list-den">全 47</span></div>
+        <div class="list-row"><span class="list-name">温泉めぐり</span><span class="list-den">全 90</span></div>
+        <div class="list-row"><span class="list-name">城めぐり</span><span class="list-den">全 82</span></div>
+        <div class="list-row"><span class="list-name">ご当地麺</span><span class="list-den">全 90</span></div>
         <div class="list-row"><span class="list-name">人生の実績</span><span class="list-den">全 30</span></div>
-        <div class="list-foot">図鑑は今後も追加予定。「この図鑑が欲しい」という声も募集しています。</div>
+        <div class="list-foot">図鑑の項目は、あわせて309。温泉・城・ご当地麺は、本アプリが独自の基準で選んでいます。</div>
       </div>
     </section>
 
@@ -307,7 +298,7 @@
       <dl class="promise">
         <div><dt>無料</dt><dd>すべての図鑑が最初から使えます。サブスクも課金もありません。</dd></div>
         <div><dt>広告なし</dt><dd>あなたの思い出の横に、広告は置きません。</dd></div>
-        <div><dt>持ち出せる</dt><dd>記録はいつでも書き出せます。データを人質に取りません。</dd></div>
+        <div><dt>書き出せる</dt><dd>記録はいつでもJSONファイルに書き出せます（アプリへの読み込みはできません）。</dd></div>
       </dl>
     </section>
 
@@ -317,16 +308,20 @@
         <h2>よくある質問</h2>
       </div>
       <details>
-        <summary>いつリリースされますか？</summary>
-        <p>いま、いちばん最初の版をつくっている最中です。事前登録いただいた方から順にお知らせし、TestFlightでの先行体験もご案内する予定です。</p>
+        <summary>いくらですか？</summary>
+        <p>無料です。すべての図鑑が最初から使えて、アプリ内課金も広告もありません。</p>
       </details>
       <details>
-        <summary>いくらになりますか？</summary>
-        <p>無料で公開する予定です。すべての図鑑が最初から使えて、広告もありません。サブスクにはしません。</p>
+        <summary>Androidでも使えますか？</summary>
+        <p>iPhone版（iOS 15.0以上）のみです。</p>
       </details>
       <details>
-        <summary>Androidには出ますか？</summary>
-        <p>まずはiPhone版からはじめます。欲しいという声が集まれば、Android版もつくります。</p>
+        <summary>記録はどこに保存されますか？</summary>
+        <p>お使いのiPhoneの中に保存されます。アカウント登録はなく、本アプリが記録をサーバーに送ることはありません。詳しくは<a href="./privacy.html">プライバシーポリシー</a>をご覧ください。</p>
+      </details>
+      <details>
+        <summary>そのほかの質問</summary>
+        <p>使い方や図鑑の項目については、<a href="./support.html">サポートページ</a>にまとめています。</p>
       </details>
 
       <div class="maker">
@@ -340,10 +335,10 @@
 
     <div class="closing">
       <h2>人生の続きを、<br>集めにいこう。</h2>
-      <p class="sub">リリース時にお知らせします。メールアドレスのみ・30秒で終わります。</p>
+      <p class="sub">App Storeで無料配信中です。</p>
       <div class="cta-block">
-        <a class="cta" href="https://docs.google.com/forms/d/e/1FAIpQLSepaC_uwpKIDaKZJRRTD216CoiCTLeAkJi6QpHua_WTklDgyg/viewform">事前登録する（無料）</a>
-        <p class="cta-note">※ メールアドレスはリリース通知のみに使用します。開発中のため、仕様・画面は変わる可能性があります。</p>
+        <a class="cta" href="https://apps.apple.com/jp/app/id6808617081">App Storeで見る（無料）</a>
+        <p class="cta-note">iPhone専用・iOS 15.0以上</p>
       </div>
     </div>
 
@@ -352,8 +347,8 @@
 
 <footer>
   <div class="f-inner">
-    <span class="f-brand"><span class="brand-mark" aria-hidden="true">図</span>人生図鑑（仮）</span>
-    <span>制作の裏側を公開中 → <a class="f-x" href="https://x.com/roku_apps">X @roku_apps</a></span>
+    <span class="f-brand"><span class="brand-mark" aria-hidden="true">図</span>人生図鑑</span>
+    <span><a class="f-x" href="./support.html">サポート</a> ／ <a class="f-x" href="./privacy.html">プライバシーポリシー</a> ／ <a class="f-x" href="https://x.com/roku_apps">X @roku_apps</a></span>
   </div>
 </footer>
 

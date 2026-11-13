@@ -5,21 +5,21 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>プライバシーポリシー | 人生図鑑</title>
 <style>
-  :root { --cream:#F6F0E4; --ink:#20304C; --ink-soft:#8A8577; --gold:#B79347; --red:#D64B33; }
+  :root { --cream:#F6F0E4; --ink:#20304C; --ink-soft:#6E6A5E; --gold:#B79347; --red:#D64B33; }
   * { margin:0; padding:0; box-sizing:border-box; }
   body {
     font-family:'Hiragino Sans','Yu Gothic UI',sans-serif;
     background:var(--cream); color:var(--ink); line-height:1.9;
   }
   main { max-width:720px; margin:0 auto; padding:48px 24px 80px; }
-  .eyebrow { color:var(--gold); font-size:12px; letter-spacing:4px; font-weight:700; }
+  .eyebrow { color:#7A5A24; font-size:12px; letter-spacing:4px; font-weight:700; }
   h1 { font-size:28px; font-weight:900; margin:4px 0 8px; }
   .meta { color:var(--ink-soft); font-size:13px; margin-bottom:32px; }
   h2 { font-size:19px; font-weight:800; margin:36px 0 8px; border-left:4px solid var(--red); padding-left:10px; }
   p, li { font-size:15px; }
   ul { padding-left:22px; margin:8px 0; }
   .box { background:#FFFCF4; border:1px solid rgba(32,48,76,.12); border-radius:12px; padding:16px 20px; margin:12px 0; }
-  a { color:var(--red); }
+  a { color:#B03A26; }
   footer { max-width:720px; margin:0 auto; padding:0 24px 48px; color:var(--ink-soft); font-size:13px; }
 </style>
 </head>
@@ -27,33 +27,35 @@
 <main>
   <div class="eyebrow">PRIVACY POLICY</div>
   <h1>プライバシーポリシー</h1>
-  <div class="meta">人生図鑑（以下「本アプリ」）／ 制定日: 2026年9月8日</div>
+  <div class="meta">人生図鑑（以下「本アプリ」）／ 制定日: 2026年9月8日 ／ 最終改定日: 2026年11月13日</div>
 
   <div class="box">
-    <strong>要旨</strong>: 本アプリは、利用者の個人情報を一切収集しません。記録されたデータはすべて利用者の端末内にのみ保存され、開発者を含む外部に送信されることはありません。
+    <strong>要旨</strong>: 本アプリは、利用者の個人情報を一切収集しません。記録されたデータは利用者の端末内に保存され、本アプリが開発者を含む外部に送信することはありません。
   </div>
 
   <h2>1. 収集する情報</h2>
   <p>本アプリは、個人情報および利用データを収集しません。具体的には次のとおりです。</p>
   <ul>
     <li>アカウント登録はありません。氏名・メールアドレス等の入力を求めることはありません。</li>
-    <li>位置情報・連絡先・写真等、端末の情報へのアクセスは行いません。</li>
+    <li>位置情報・連絡先等、端末の情報へのアクセスは行いません。</li>
+    <li>写真ライブラリについては、シェアカードの画像を「写真」に保存するとき（iOSの共有シートで「画像を保存」を選んだとき）に限り、写真への追加のみの許可を求めます。写真の読み取りや一覧の取得は行いません。</li>
     <li>アクセス解析・行動トラッキング・広告配信のためのツール（SDK）は組み込んでいません。</li>
   </ul>
 
   <h2>2. データの保存場所</h2>
-  <p>本アプリで記録した内容（達成の記録・日付・メモ・実績の解除状況）は、すべて利用者の端末内のデータベースに保存されます。開発者のサーバーへ送信されることはありません（本アプリはサーバーを持ちません）。</p>
+  <p>本アプリで記録した内容（達成の記録・日付・メモ・実績の解除状況）と、アプリの表示に関する設定（お知らせを閉じたかどうか等）は、すべて利用者の端末内のデータベースに保存されます。開発者のサーバーへ送信されることはありません（本アプリはサーバーを持ちません）。</p>
+  <p>このデータベースは、iOSの仕組みにより、利用者ご自身のiPhoneのバックアップ（iCloudバックアップやパソコンへのバックアップ）に含まれる場合があります。バックアップの扱いはAppleのサービスと利用者の設定に従い、開発者がその内容を受け取ることはありません。</p>
 
   <h2>3. データの外部共有について</h2>
   <p>次の機能は、いずれも利用者自身の操作によってのみ実行され、共有先も利用者が選択します。</p>
   <ul>
-    <li><strong>シェアカード</strong>: 達成率をまとめた画像（PNG）を生成し、iOSの共有シートで共有できます。</li>
-    <li><strong>JSONエクスポート</strong>: 記録データをJSONファイルとして書き出し、iOSの共有シートで保存・共有できます。</li>
+    <li><strong>シェアカード</strong>: 達成率をまとめた画像（PNG）を生成し、iOSの共有シートで共有・保存できます。共有するときは、画像とあわせて文面「#人生図鑑」と、本アプリのApp Storeページへのリンクが添えられます。このリンクには、シェア経由の閲覧数やダウンロード数をApp Store Connect（Apple）で合計して確かめるための識別子（ct=share）等が含まれます。利用者個人を識別する情報は含まれません。</li>
+    <li><strong>JSONエクスポート</strong>: 記録データをJSONファイルとして書き出し、iOSの共有シートで保存・共有できます。共有するときは、文面「人生図鑑の記録データ」が添えられます。</li>
   </ul>
   <p>これらの機能で生成されたファイルの取り扱いは、利用者が選択した共有先（SNS・ストレージ等）の規約に従います。</p>
 
   <h2>4. データの削除</h2>
-  <p>記録は本アプリ内でいつでも個別に取り消せます。また、本アプリを端末から削除すると、保存されたデータもすべて削除されます。開発者側にデータの複製は存在しません。</p>
+  <p>記録は本アプリ内でいつでも個別に取り消せます。また、本アプリを端末から削除すると、端末内に保存されたデータもすべて削除されます（削除する前に作成されたiPhoneのバックアップには、データが残っている場合があります）。開発者側にデータの複製は存在しません。</p>
 
   <h2>5. お子様のプライバシー</h2>
   <p>本アプリは個人情報を収集しないため、年齢を問わず安心してご利用いただけます。</p>
@@ -62,7 +64,7 @@
   <p>本ポリシーを変更する場合は、本ページにて告知します。重要な変更がある場合は、アプリのアップデート情報でもお知らせします。</p>
 
   <h2>7. お問い合わせ</h2>
-  <p>本ポリシーに関するお問い合わせは、<a href="mailto:contact@hyphamania.com">contact@hyphamania.com</a> までお願いします。</p>
+  <p>本ポリシーに関するお問い合わせは、<a href="mailto:contact@hyphamania.com">contact@hyphamania.com</a> までお願いします。お問い合わせでいただいたメールアドレス等は、ご返信のためにのみ使用します。</p>
 </main>
 <footer>© 2026 hypha</footer>
 </body>
